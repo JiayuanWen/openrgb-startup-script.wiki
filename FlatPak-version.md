@@ -17,5 +17,4 @@ If set to true, OpenRGB will close itself after applying a profile, otherwise it
 
 ## Execute on Startup
 Set the script to execute on login. \
-This depends on the desktop environment (Plasma, GNOME, Cinnamon, Mate...) you're using, so you will have to search it up how to set login scripts for yours. \
-Just be sure the path to script is ```/path/to/openRGB-login-flatpak.sh``` when asked.
+The steps depend on your desktop environment (Plasma, GNOME, Cinnamon, Mate...), so you will have to search it up how to setup login scripts for your DE. Just be sure the path to script is ```/path/to/openRGB-login-flatpak.sh``` when asked.
