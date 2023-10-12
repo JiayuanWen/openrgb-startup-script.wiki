@@ -1,6 +1,9 @@
 ## Installation
 1. Download the sh file [here](https://github.com/JiayuanWen/openrgb-startup-script/releases/tag/v1.1-flatpak)
 2. Save it to a location of your choice
+3. Make the script executable: \
+```chmod +x /path/to/openRGB-login-appimage.sh``` 
+4. Refer to **Usage** below for additional settings. Once set, you can run the script without any flag to execute it. 
 
 ## Usage
 #### Change which profile to load
