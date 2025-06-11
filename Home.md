@@ -5,5 +5,7 @@ Which version of OpenRGB do you have?
 * [AUR (WIP)]()
 * [Native](https://github.com/JiayuanWen/openrgb-startup-script/wiki/Native-version)
 
+<!--
 ## Set Script To Run At Startup
 * [Instructions](https://github.com/JiayuanWen/openrgb-startup-script/wiki/Startup)
+-->
